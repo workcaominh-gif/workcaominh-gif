@@ -37,6 +37,8 @@ Every project below is published with its code, results against a baseline, a de
 |---|---|---|
 | [lane-departure-openpilot](https://github.com/workcaominh-gif/lane-departure-openpilot) | Lane-departure warning from openpilot lane lines | 81% of crossings at 7.3 other warnings/h (comma2k19, held out) |
 | [vn-speed-sign-reader](https://github.com/workcaominh-gif/vn-speed-sign-reader) | Vietnamese speed-limit sign detection + reading | read accuracy 0.782 |
+| [openpilot-coreml-iphone](https://github.com/workcaominh-gif/openpilot-coreml-iphone) | comma.ai's openpilot driving model on iPhone via Core ML | 4.1 ms p50 on iPhone 15 Pro |
+| [monocular-lead-distance](https://github.com/workcaominh-gif/monocular-lead-distance) | Distance to the car ahead from one camera + Vietnam's following-distance rule | method; accuracy not yet measured |
 
 ## Apps, assistant, data
 
@@ -45,6 +47,9 @@ Every project below is published with its code, results against a baseline, a de
 | [gapcat-ios-showcase](https://github.com/workcaominh-gif/gapcat-ios-showcase) | Gap Cat iPhone app: architecture, models, latency, Swift alert pipeline |
 | [mimi-driving-assistant](https://github.com/workcaominh-gif/mimi-driving-assistant) | On-phone Vietnamese voice assistant: 93% tool / 63% fact accuracy on 44 cases |
 | [driver-anomaly-vits](https://github.com/workcaominh-gif/driver-anomaly-vits) | In-cabin driver anomaly detection (trained on the wrong data first; lesson + fix) |
+| [gapcat-android-port](https://github.com/workcaominh-gif/gapcat-android-port) | Android port: Kotlin, Jetpack Compose, NCNN with PyTorch parity checks |
+| [collision-negative-experiments](https://github.com/workcaominh-gif/collision-negative-experiments) | Seven small dead ends from the collision work, each with its number |
+| [name-that-llm-kaggle](https://github.com/workcaominh-gif/name-that-llm-kaggle) | Kaggle "Name That LLM": style features, small-LM probes, stacking (0.721 public LB) |
 | [dashcam-crash-mining-tools](https://github.com/workcaominh-gif/dashcam-crash-mining-tools) | Tools to build a crash / near-miss dataset: 142 videos, 95 own-car crashes, 1,013 near-misses labelled |
 
 Earlier: [gtsrb-1layer-mlp-edge-features](https://github.com/workcaominh-gif/gtsrb-1layer-mlp-edge-features) (95–96% on GTSRB with a one-hidden-layer MLP).
